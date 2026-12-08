@@ -31,12 +31,21 @@ The text asks Claude not to record secrets or personal data. But it doesn't say 
 
 Whatever you choose, read the notes before you share them with anyone. A written rule is a request, not a guarantee.
 
+## Prompt injection is your responsibility
+
+Prompt injection means instructions for the AI hidden inside ordinary text. Claude rereads its notes in later sessions and acts on them. So if a hidden instruction gets into a note, from a web page or a file Claude read, or from someone else's change, it keeps coming back.
+
+This text does not solve that problem. You have to control what gets into the `knowledge` folder yourself. For example:
+
+- review changes in `knowledge/` by hand, as you would review code;
+- use a separate agent that checks what gets into the folder, on your machine or in CI/CD.
+
 ## What it can't do
 
 - **It doesn't always work.** These are instructions, and Claude can skip them without telling you.
 - **It doesn't know what matters to you.** Sometimes it saves something useless, and sometimes it misses the important thing.
 - **It doesn't keep notes up to date.** A note can be wrong or become outdated. Claude corrects it only if it happens to notice.
-- **It doesn't protect your secrets.** See the section above.
+- **It doesn't protect your secrets or stop prompt injection.** See the two sections above.
 - **It doesn't remember across projects.** Each project collects its own notes, starting from the day you add the text. Earlier conversations are not included.
 - **It doesn't make Claude smarter.** Claude only gets to reread what was written down.
 - **It is made for Claude Code.** Other AI assistants may not load the notes on their own.
