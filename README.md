@@ -8,10 +8,9 @@ The notes are ordinary files inside the project. If you share them along with it
 
 ## What you get
 
-- **You explain things once.** What you told Claude about your project and your preferences is written down, so nobody has to repeat it.
-- **Solved problems stay solved.** Claude notes what went wrong, what fixed it and what didn't work.
-- **The knowledge travels with the project.** The notes are files in it. Share them along with the project, and each person's Claude knows what the others have already figured out. No server, no accounts.
-- **The notes are yours.** They are ordinary text files. You can read, edit or delete any of them.
+- **Knowledge that can be reused.** A note describes how a problem was solved or how something is done, and what was tried and didn't work. It is written for a reader who wasn't there, so it can be used again later, passed to someone else or copied into another project.
+- **Fewer repeated explanations.** What you tell Claude about the project and about how you want things done is saved as well, so you say it once.
+- **The notes are yours.** They are ordinary text files in your project, with no server and no accounts behind them. You can read, edit or delete any of them.
 - **Short enough to check.** The whole prompt is under 600 words. You can read every line before you trust it and change any rule you don't like. There is nothing to install.
 
 ## How to use it
@@ -50,7 +49,7 @@ This prompt does not solve that problem. You have to control what gets into the 
 - **It doesn't keep notes up to date.** A note can be wrong or become outdated. Claude corrects it only if it happens to notice.
 - **It doesn't settle disagreements.** If two people's notes contradict each other or change the same file, you sort it out yourselves.
 - **It doesn't protect your secrets or stop prompt injection.** See the two sections above.
-- **It doesn't remember across projects.** Each project collects its own notes, starting from the day you add the prompt. Earlier conversations are not included.
+- **It doesn't remember across projects.** Each project collects its own notes, starting from the day you add the prompt. Earlier conversations are not included. To reuse a note in another project, you copy it there yourself.
 - **It doesn't make Claude smarter.** Claude only gets to reread what was written down.
 - **It is made for Claude Code.** Other AI assistants may not load the notes on their own.
 - **It is untested with many notes.** How it copes with hundreds of them is unknown.
