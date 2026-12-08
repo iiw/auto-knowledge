@@ -31,7 +31,7 @@ The text asks Claude not to record secrets or personal data. But it doesn't say 
 
 Whatever you choose, read the notes before you share them with anyone. A written rule is a request, not a guarantee.
 
-## Prompt injection is your responsibility
+## Watch out for prompt injection
 
 Prompt injection means instructions for the AI hidden inside ordinary text. Claude rereads its notes in later sessions and acts on them. So if a hidden instruction gets into a note, from a web page or a file Claude read, or from someone else's change, it keeps coming back.
 
