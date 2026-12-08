@@ -1,16 +1,16 @@
 # auto-knowledge
 
-**A shared memory for your project, in a prompt of under 600 words.**
+auto-knowledge is a prompt for your `CLAUDE.md`, under 600 words. With it, Claude collects knowledge about your project on its own while it works.
 
-Work on a project is spread out: several people, several computers, many separate Claude sessions. Each of them starts without knowing what the others have already figured out.
+When a task is done, Claude goes over what it did and what you told it, and saves anything worth keeping as a note in the `knowledge` folder of your project. You don't have to ask for this or write anything yourself.
 
-Paste this prompt into your `CLAUDE.md`, and Claude starts keeping notes. After each task it looks back, picks out what is worth remembering and writes it down in a `knowledge` folder inside your project. The notes travel with the project, so everyone who works on it starts from the same notes instead of from scratch.
+The notes are ordinary files inside the project. If you share them along with it, your colleagues' Claude reads the same notes, and so does yours on another computer.
 
 ## What you get
 
-- **One memory for everyone.** The notes are files in your project. Share them along with it, and each person's Claude knows what the others have already figured out. No server, no accounts.
 - **You explain things once.** What you told Claude about your project and your preferences is written down, so nobody has to repeat it.
 - **Solved problems stay solved.** Claude notes what went wrong, what fixed it and what didn't work.
+- **The knowledge travels with the project.** The notes are files in it. Share them along with the project, and each person's Claude knows what the others have already figured out. No server, no accounts.
 - **The notes are yours.** They are ordinary text files. You can read, edit or delete any of them.
 - **Short enough to check.** The whole prompt is under 600 words. You can read every line before you trust it and change any rule you don't like. There is nothing to install.
 
