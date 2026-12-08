@@ -14,12 +14,10 @@ After each task Claude looks back at what happened, picks out what is worth reme
 ## How to use it
 
 1. Copy everything from [CLAUDE.md](CLAUDE.md) and paste it at the end of the `CLAUDE.md` in your project. If your project has none, copy the whole file.
-2. Next to it, create a folder named `knowledge` with an empty file `INDEX.md` inside. Claude keeps the list of notes there.
-3. Decide what Claude may write down (see the next section).
-4. Work as usual. If Claude asks permission to load `knowledge/INDEX.md`, say yes. When it finishes a task, it tells you in one line what it noted.
-5. Look through the new notes from time to time. Fix what is wrong and delete what is useless.
+2. Decide what Claude may write down (see the next section).
+3. Work as usual. Claude creates the `knowledge` folder itself and tells you in one line what it noted after a task.
 
-Claude writes notes in the language your project uses. If there is none, it uses yours.
+Look through the notes from time to time: fix what is wrong and delete what is useless. Claude writes them in the language your project uses, or in yours if there is none.
 
 ## Decide what goes into the notes
 
